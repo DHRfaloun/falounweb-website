@@ -1,0 +1,44 @@
+{
+  "name": "falounweb",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@types/node": "20.10.5",
+    "@types/react": "18.2.45",
+    "@types/react-dom": "18.2.18",
+    "typescript": "5.3.3",
+    "tailwindcss": "3.3.6",
+    "autoprefixer": "10.4.16",
+    "postcss": "8.4.32",
+    "@tailwindcss/typography": "0.5.10",
+    "@tailwindcss/forms": "0.5.7",
+    "lucide-react": "0.294.0",
+    "framer-motion": "10.16.16",
+    "react-hook-form": "7.48.2",
+    "nodemailer": "6.9.7",
+    "@types/nodemailer": "6.4.14",
+    "next-sitemap": "4.2.3",
+    "gray-matter": "4.0.3",
+    "remark": "15.0.1",
+    "remark-html": "16.0.1",
+    "date-fns": "2.30.0"
+  },
+  "devDependencies": {
+    "eslint": "8.56.0",
+    "eslint-config-next": "14.0.4",
+    "@typescript-eslint/eslint-plugin": "6.15.0",
+    "@typescript-eslint/parser": "6.15.0",
+    "prettier": "3.1.1",
+    "prettier-plugin-tailwindcss": "0.5.9"
+  }
+}
